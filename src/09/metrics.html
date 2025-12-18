@@ -1,0 +1,23 @@
+# HELP custom_cpu_usage_total_percentage The total CPU usage in percentage.
+# TYPE custom_cpu_usage_total_percentage gauge
+custom_cpu_usage_total_percentage 14.2
+
+# HELP custom_memory_total_mb Total memory in megabytes.
+# TYPE custom_memory_total_mb gauge
+custom_memory_total_mb 16583.73
+
+# HELP custom_memory_used_mb Used memory in megabytes.
+# TYPE custom_memory_used_mb gauge
+custom_memory_used_mb 3846.41
+
+# HELP custom_disk_total_mb Total disk space in megabytes.
+# TYPE custom_disk_total_mb gauge
+custom_disk_total_mb{partition="/"} 61424
+
+# HELP custom_disk_used_mb Used disk space in megabytes.
+# TYPE custom_disk_used_mb gauge
+custom_disk_used_mb{partition="/"} 24696
+
+# HELP custom_disk_available_mb Available disk space in megabytes.
+# TYPE custom_disk_available_mb gauge
+custom_disk_available_mb{partition="/"} 33577
